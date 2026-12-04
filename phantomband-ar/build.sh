@@ -16,5 +16,4 @@ assert digest == "6edbdb7029452f23e0713b40360549c36cd8bb95e4bad856ee2582747da5f4
 Path("public/PhantomBand_Sense_v03.glb").write_bytes(data)
 print("Built PhantomSense from user Blender export: 250 objects, 7.43 MB, sha256="+digest)
 PY
-python3 -m pip install --disable-pip-version-check --no-cache-dir numpy trimesh pillow
-python3 realistic_postprocess.py
+python3 dark_finish.py
