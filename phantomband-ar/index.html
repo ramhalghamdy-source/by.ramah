@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#07161b">
-  <meta name="description" content="استعرض النموذج التفاعلي PhantomBand Sense v0.3 بتقنية 3D والواقع المعزز.">
-  <title>PhantomBand Sense — 3D & AR Experience</title>
+  <meta name="description" content="استعرض النموذج التفاعلي PhantomSense v0.3 بتقنية 3D والواقع المعزز.">
+  <title>PhantomSense | 3D & AR Experience</title>
   <link rel="preconnect" href="https://unpkg.com" crossorigin>
   <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
   <style>
@@ -45,18 +45,18 @@
     #notice{display:none;margin-top:10px;background:#14373d;border:1px solid #4c9a90;color:#e4fff5;padding:12px;border-radius:9px;text-align:center;font-size:12px}
     @media(max-width:850px){.shell{padding:14px}.hero{grid-template-columns:1fr}.stage,.stage model-viewer{min-height:65vh;height:65vh}.sidebar{padding:10px 2px}header{padding-bottom:15px}h1{font-size:33px}.details{grid-template-columns:repeat(3,1fr)}.metric{padding:8px;font-size:12px}}
     @media(max-width:450px){.stage,.stage model-viewer{min-height:57vh;height:57vh}.stage-bottom .btn{padding:9px 11px;font-size:11px}.brand strong{font-size:17px}.features{gap:8px}.feature{padding:12px}.features b{font-size:12px}.metric strong{font-size:20px}}
-  </style>
+  .brandmark{width:93px;height:63px;object-fit:contain;border-radius:12px;background:#fff;padding:4px;box-shadow:0 5px 20px #0003}.logo-showcase{max-width:355px;background:white;padding:12px 14px;margin:0 0 17px;border-radius:19px;box-shadow:0 10px 30px #0003}.logo-showcase img{display:block;width:100%;height:auto;object-fit:contain}@media(max-width:850px){.brandmark{width:73px;height:50px}.logo-showcase{max-width:270px}}</style>
 </head>
 <body>
 <div class="shell">
   <header>
-    <div class="brand"><div class="logo">≈</div><div><strong>PhantomBand Sense</strong><span>SMART REHABILITATION CONCEPT</span></div></div>
+    <div class="brand"><img class="brandmark" data-phantomsense-logo alt="PhantomSense logo"><div><strong>PhantomSense</strong><span>SMART REHABILITATION CONCEPT</span></div></div>
     <div class="chip"><span class="dot"></span> Version 0.3 · 3D + AR viewer</div>
   </header>
   <main class="hero">
     <section class="stage" aria-label="عارض النموذج ثلاثي الأبعاد">
       <div class="gridlines"></div>
-      <model-viewer id="viewer" src="./PhantomBand_Sense_v03.glb" alt="نموذج PhantomBand Sense v0.3 ثلاثي الأبعاد" ar ar-modes="webxr scene-viewer quick-look" ar-scale="fixed" camera-controls touch-action="pan-y" shadow-intensity="1.3" shadow-softness="0.8" environment-image="neutral" exposure="1.3" camera-orbit="35deg 68deg 0.40m" camera-target="0m 0m -0.11m" min-camera-orbit="auto auto 0.16m" max-camera-orbit="auto auto 1.4m" interaction-prompt="auto" loading="eager">
+      <model-viewer id="viewer" src="./PhantomSense_Sense_v03.glb" alt="نموذج PhantomSense v0.3 ثلاثي الأبعاد" ar ar-modes="webxr scene-viewer quick-look" ar-scale="fixed" camera-controls touch-action="pan-y" shadow-intensity="1.3" shadow-softness="0.8" environment-image="neutral" exposure="1.3" camera-orbit="35deg 68deg 0.40m" camera-target="0m 0m -0.11m" min-camera-orbit="auto auto 0.16m" max-camera-orbit="auto auto 1.4m" interaction-prompt="auto" loading="eager">
       </model-viewer>
       <div class="stage-top"><span class="tag">INTERACTIVE 3D MODEL</span><span class="tag">220 mm reference length</span></div>
       <div class="loading" id="loading">جارٍ تحميل النموذج ثلاثي الأبعاد...</div>
@@ -67,10 +67,10 @@
         <button class="btn" onclick="setView('iso',this)">360°</button>
       </div>
     </section>
-    <aside class="sidebar">
-      <div class="eyebrow">PHANTOMBAND · WEARABLE TECHNOLOGY</div>
-      <h1>انظر إلى المستقبل<br>مع <em>PhantomBand</em></h1>
-      <p class="desc">استعرض أحدث تصميم لـ<strong>PhantomBand Sense v0.3</strong>، وهو نموذج تصوري لكمّ ذكي لمراقبة نشاط العضلات وتقديم تغذية حسية مساعدة لمبتوري الأطراف.</p>
+    <aside class="sidebar"><div class="logo-showcase"><img data-phantomsense-logo alt="شعار PhantomSense" /></div>
+      <div class="eyebrow">PHANTOMSENSE · WEARABLE TECHNOLOGY</div>
+      <h1>اكتشف مستقبل التأهيل<br>مع <em>PhantomSense</em></h1>
+      <p class="desc">استعرض أحدث تصميم لـ<strong>PhantomSense v0.3</strong>، وهو نموذج تصوري لكمّ ذكي لمراقبة نشاط العضلات وتقديم تغذية حسية مساعدة لمبتوري الأطراف.</p>
       <div class="features">
         <div class="feature"><div class="number">01 / SENSOR</div><b>sEMG Sensors</b><small>مواقع تسجيل النشاط العضلي</small></div>
         <div class="feature"><div class="number">02 / FEEDBACK</div><b>Vibration</b><small>وحدات الاهتزاز اللمسي</small></div>
@@ -79,15 +79,16 @@
       </div>
       <button id="arButton" class="launch">◈ استعرض الجهاز في غرفتك (AR)</button>
       <p class="hint">حرّك المجسم بإصبعك أو الماوس، وقرّبه بإصبعين أو بعجلة الماوس. يعمل الواقع المعزز على الأجهزة المتوافقة.</p>
-      <div class="utility"><a class="download" href="./PhantomBand_Sense_v03.glb" download>↓ تحميل نموذج 3D</a><button class="download" id="resetButton">↺ إعادة ضبط العرض</button></div>
+      <div class="utility"><a class="download" href="./PhantomSense_Sense_v03.glb" download>↓ تحميل نموذج 3D</a><button class="download" id="resetButton">↺ إعادة ضبط العرض</button></div>
       <div id="notice" role="status"></div>
       <div class="note">هذا نموذج مفاهيمي هندسي للعرض والتطوير، وليس جهازًا طبيًا معتمدًا، ولا يثبت اكتشاف الألم أو فعالية تخفيفه.</div>
     </aside>
   </main>
   <div class="details"><div class="metric"><strong>220 mm</strong><span>طول النموذج المرجعي</span></div><div class="metric"><strong>119</strong><span>قطعة هندسية مستقلة</span></div><div class="metric"><strong>v0.3</strong><span>أحدث إصدار مفاهيمي</span></div></div>
-  <footer>PhantomBand Sense · 3D & AR Concept Experience — designed for prototype presentation</footer>
+  <footer>PhantomSense · 3D & AR Concept Experience — designed for prototype presentation</footer>
 </div>
 <script>
+document.querySelectorAll('[data-phantomsense-logo]').forEach(el=>{el.src='data:image/webp;base64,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';});
 const viewer=document.getElementById('viewer'); const loading=document.getElementById('loading'); const arButton=document.getElementById('arButton'); const notice=document.getElementById('notice');
 const orbits={front:'0deg 90deg 0.42m',side:'90deg 90deg 0.42m',top:'0deg 0deg 0.45m',iso:'35deg 68deg 0.40m'};
 function setView(which,el){viewer.removeAttribute('auto-rotate');viewer.cameraOrbit=orbits[which];viewer.cameraTarget='0m 0m -0.11m';document.querySelectorAll('.stage-bottom .btn').forEach(b=>b.classList.remove('active'));el.classList.add('active');if(which==='iso')viewer.setAttribute('auto-rotate','');}
